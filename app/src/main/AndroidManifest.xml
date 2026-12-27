@@ -5,6 +5,8 @@
 
     <application
         android:label="Qurama Jome Masjidi"
+        android:icon="@drawable/qurama_jome_icon"
+        android:roundIcon="@drawable/qurama_jome_icon"
         android:usesCleartextTraffic="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
